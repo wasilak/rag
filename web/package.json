@@ -20,7 +20,7 @@
     "@types/node": "~26.6.0",
     "@types/react": "~19",
     "@types/react-dom": "~19",
-    "motion": "^14.0.0",
+    "motion": "^15.0.0",
     "react": "~19",
     "react-dom": "~19",
     "react-markdown": "~10",
